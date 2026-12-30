@@ -41,6 +41,16 @@ font-size:28px;
 font-weight:700;
 }
 
+.brand h2{
+line-height:1.25;
+}
+
+.brand p{
+font-size:14px;
+color:#f2a678;
+margin-top:2px;
+}
+
 nav ul{
 display:flex;
 gap:20px;
@@ -96,6 +106,7 @@ line-height:1.6;
 
 .section{
 padding:80px 0;
+scroll-margin-top:45px;
 }
 
 .section h2{
@@ -235,6 +246,15 @@ color:#d6d6d6;
 margin-bottom:10px;
 }
 
+.contactText a{
+color:#f2a678;
+text-decoration:none;
+}
+
+.contactText a:hover{
+text-decoration:underline;
+}
+
 .contactIcons{
 display:flex;
 justify-content:center;
@@ -252,7 +272,7 @@ color:#f2a678;
 transform:scale(1.15);
 }
 
-.contactIcons i{
+.contactIcons svg{
 width:32px;
 height:32px;
 }
@@ -266,8 +286,24 @@ margin-top:40px;
 
 @media (max-width:768px){
 
+nav{
+position:static;
+}
+
+.section{
+scroll-margin-top:0;
+}
+
 .navContainer{
 flex-direction:column;
+}
+
+.brand{
+text-align:center;
+}
+
+.brand p{
+font-size:13px;
 }
 
 nav ul{
@@ -457,10 +493,6 @@ margin-bottom:20px;
 }
 
 @media (max-width:768px){
-
-#notes{
-scroll-margin-top:80px;
-}
 
 .notes{
 grid-template-columns:none;
