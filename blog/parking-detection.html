@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>How to Find an Available Parking Space in Central Belgrade? | Goran Mimić</title>
+<meta name="description" content="A prototype by Goran Mimić that uses YOLOv8n and camera footage to detect available parking spaces in central Belgrade.">
+<link rel="canonical" href="https://mimicgoran.github.io/blog/parking-detection.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Find an Available Parking Space in Central Belgrade?">
+<meta property="og:description" content="A prototype that uses YOLOv8n and camera footage to detect available parking spaces in central Belgrade.">
+<meta property="og:url" content="https://mimicgoran.github.io/blog/parking-detection.html">
+<meta property="og:image" content="https://mimicgoran.github.io/media/parking-detection.jpg">
+
+<link rel="stylesheet" href="../style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "VideoObject",
+"name": "How to Find an Available Parking Space in Central Belgrade?",
+"description": "A prototype that uses YOLOv8n and camera footage to detect available parking spaces in central Belgrade.",
+"thumbnailUrl": "https://mimicgoran.github.io/media/parking-detection.jpg",
+"contentUrl": "https://mimicgoran.github.io/media/parking-detection.mp4",
+"uploadDate": "2026-12-30T17:00:00+01:00",
+"duration": "PT20S",
+"author": {"@type": "Person", "name": "Goran Mimić", "alternateName": "Goran Mimic", "url": "https://mimicgoran.github.io/"}
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+<div class="container navContainer">
+<h2>Goran Mimić</h2>
+
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#notes">Projects &amp; Notes</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="container post">
+
+<a href="index.html" class="postBack">&larr; All posts</a>
+
+<h1>How to Find an Available Parking Space in Central Belgrade?</h1>
+<p class="postMeta">Goran Mimić</p>
+
+<video class="postVideo" controls muted playsinline preload="metadata" width="1280" height="720" poster="../media/parking-detection.jpg" aria-label="Video of a Belgrade street: a green marker appears when a parking space becomes available">
+<source src="../media/parking-detection.mp4" type="video/mp4">
+</video>
+
+<p>If the clickbait title brought you here, I’ll start by telling you something you probably already know: finding an available parking space in Belgrade has become an almost impossible mission. There are numerous reasons for this, and most of us could easily name a few off the top of our heads.</p>
+
+<p>Let me start with three:</p>
+
+<ul>
+<li>Parts of the city, particularly its historic centre, were never designed to accommodate today’s volume of vehicles.</li>
+<li>The lack of a high capacity public transport system, or, to put it simply, a metro.</li>
+<li>The phenomenon of induced demand, where increasing parking capacity in central urban areas ultimately encourages greater car usage and contributes to additional traffic congestion.</li>
+</ul>
+
+<p>On top of all that, we’re not particularly willing to give up our cars. In our culture, cars are almost treated as family members, and many people even have nicknames for their beloved vehicles.</p>
+
+<p>While driving around unsuccessfully looking for parking yesterday, I started wondering whether there was a solution that could at least ease the problem. What frustrated me most was knowing that somewhere out there, a perfectly good parking space was waiting just for me, and I had no idea how to find it.</p>
+
+<p>That’s why I started working on a solution that could make life a little easier for me and, hopefully, for others too.</p>
+
+<p>The idea is to develop an application that uses camera feeds to detect available parking spaces in real time and then navigates users directly to them. While it may sound complicated, it’s certainly technically feasible.</p>
+
+<p>Using YOLOv8n, I managed to turn this idea into a working prototype, at least within the limits of my available resources and considering that this is purely a hobby project.</p>
+
+<p>The model detects vehicles and monitors predefined parking spaces. As soon as a space becomes available, a visual indicator appears. The next step is relatively straightforward: using a GIS application to navigate users from their current location to their newly discovered parking space.</p>
+
+<p>With an existing network of cameras across the city, there is already a potential foundation for implementing such a solution in practice, perhaps even as part of Serbia’s eGovernment portal, provided that the necessary data access, technical and privacy requirements are met.</p>
+
+<nav class="postNav" aria-label="More posts">
+<a href="urban-reporting.html"><span>&larr; Previous</span>Can Belgrade Become a Little “Smarter”?</a>
+<a href="underground-ar.html" class="next"><span>Next &rarr;</span>Have You Ever Wondered What Lies Beneath the Public Spaces We Walk Across Every Day?</a>
+</nav>
+
+</main>
+
+<footer>
+<div class="container">
+<p>© 2026 Goran Mimic</p>
+</div>
+</footer>
+
+</body>
+</html>

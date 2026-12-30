@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Where Does Serbia’s Electricity Flow? | Goran Mimić</title>
+<meta name="description" content="An interactive 3D map by Goran Mimić of Serbia’s cross-border electricity flows, built with GIS and ENTSO-E data.">
+<link rel="canonical" href="https://mimicgoran.github.io/blog/electricity-flows.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Where Does Serbia’s Electricity Flow?">
+<meta property="og:description" content="An interactive 3D map of Serbia’s cross-border electricity flows, built with GIS and ENTSO-E data.">
+<meta property="og:url" content="https://mimicgoran.github.io/blog/electricity-flows.html">
+<meta property="og:image" content="https://mimicgoran.github.io/media/electricity-flows.jpg">
+
+<link rel="stylesheet" href="../style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "VideoObject",
+"name": "Where Does Serbia’s Electricity Flow?",
+"description": "An interactive 3D map of Serbia’s cross-border electricity flows, built with GIS and ENTSO-E data.",
+"thumbnailUrl": "https://mimicgoran.github.io/media/electricity-flows.jpg",
+"contentUrl": "https://mimicgoran.github.io/media/electricity-flows.mp4",
+"uploadDate": "2026-12-30T17:00:00+01:00",
+"duration": "PT12S",
+"author": {"@type": "Person", "name": "Goran Mimić", "alternateName": "Goran Mimic", "url": "https://mimicgoran.github.io/"}
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+<div class="container navContainer">
+<h2>Goran Mimić</h2>
+
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#notes">Projects &amp; Notes</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="container post">
+
+<a href="index.html" class="postBack">&larr; All posts</a>
+
+<h1>Where Does Serbia’s Electricity Flow?</h1>
+<p class="postMeta">Goran Mimić · November 2026</p>
+
+<video class="postVideo" controls muted playsinline preload="metadata" width="1278" height="720" poster="../media/electricity-flows.jpg" aria-label="Screen recording of the 3D map: arcs show hourly electricity flows between Serbia and neighbouring countries, with actual, scheduled and difference views">
+<source src="../media/electricity-flows.mp4" type="video/mp4">
+</video>
+
+<p>According to Serbia’s national meteorological service, we’re in for a long, cold winter. As temperatures drop, we all start thinking about heating, and the same questions come up every year: will there be enough energy to meet demand, and at what cost?</p>
+
+<p>While we wait for those answers, I was curious about something simpler: where does our electricity come from when domestic production falls short, and where does it go when we generate more than we need?</p>
+
+<p>Using GIS, I transformed ENTSO-E data into an interactive 3D map of Serbia’s cross-border electricity flows.</p>
+
+<p>The map visualises hourly averages of measured physical power flows (MW) across Serbia’s borders and compares them with net scheduled exchanges. The difference between the two represents unscheduled flows.</p>
+
+<p>In an interconnected power grid, electricity follows the laws of physics rather than commercial agreements, flowing through all available parallel paths across the network.</p>
+
+<nav class="postNav" aria-label="More posts">
+<a href="viewshed.html"><span>&larr; Previous</span>How Can You Combine GIS with Your Hobbies?</a>
+<a href="train-map.html" class="next"><span>Next &rarr;</span>The Train You Are Waiting For Is Exceptionally Not Running</a>
+</nav>
+
+</main>
+
+<footer>
+<div class="container">
+<p>© 2026 Goran Mimic</p>
+</div>
+</footer>
+
+</body>
+</html>

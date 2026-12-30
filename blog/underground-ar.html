@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Have You Ever Wondered What Lies Beneath the Public Spaces We Walk Across Every Day? | Goran Mimić</title>
+<meta name="description" content="An application by Goran Mimić that combines GIS and augmented reality to visualise underground pipes and cables on site.">
+<link rel="canonical" href="https://mimicgoran.github.io/blog/underground-ar.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Have You Ever Wondered What Lies Beneath the Public Spaces We Walk Across Every Day?">
+<meta property="og:description" content="An application that combines GIS and augmented reality to visualise underground pipes and cables on site.">
+<meta property="og:url" content="https://mimicgoran.github.io/blog/underground-ar.html">
+<meta property="og:image" content="https://mimicgoran.github.io/media/underground-ar.jpg">
+
+<link rel="stylesheet" href="../style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "VideoObject",
+"name": "Have You Ever Wondered What Lies Beneath the Public Spaces We Walk Across Every Day?",
+"description": "An application that combines GIS and augmented reality to visualise underground pipes and cables on site.",
+"thumbnailUrl": "https://mimicgoran.github.io/media/underground-ar.jpg",
+"contentUrl": "https://mimicgoran.github.io/media/underground-ar.mp4",
+"uploadDate": "2026-12-30T17:00:00+01:00",
+"duration": "PT24S",
+"author": {"@type": "Person", "name": "Goran Mimić", "alternateName": "Goran Mimic", "url": "https://mimicgoran.github.io/"}
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+<div class="container navContainer">
+<h2>Goran Mimić</h2>
+
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#notes">Projects &amp; Notes</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="container post">
+
+<a href="index.html" class="postBack">&larr; All posts</a>
+
+<h1>Have You Ever Wondered What Lies Beneath the Public Spaces We Walk Across Every Day?</h1>
+<p class="postMeta">Goran Mimić</p>
+
+<video class="postVideo" controls muted playsinline preload="metadata" width="498" height="640" poster="../media/underground-ar.jpg" aria-label="Screen recording of the app: two manholes are marked with pins and underground cables appear over the street in augmented reality">
+<source src="../media/underground-ar.mp4" type="video/mp4">
+</video>
+
+<p>Chances are you haven’t, which is probably the only “normal” answer. But if you’re curious about the subject, the good news is that finding out is relatively straightforward. You just need to overcome a few minor challenges along the way:</p>
+
+<ul>
+<li>Obtain access to utility cadastre data.</li>
+<li>Find a way to link your location to the relevant infrastructure.</li>
+<li>Perform spatial alignment of the geometries.</li>
+<li>Ensure clear and intuitive data visualisation.</li>
+<li>Bring everything together in a single application.</li>
+</ul>
+
+<p>To save you three to five working days, I developed an application that does exactly that by combining GIS and augmented reality (AR).</p>
+
+<p>The idea behind this project is not new, as similar solutions already exist and are used in practice. However, most of them rely on specialised hardware to achieve high spatial accuracy, whereas my approach is primarily software based.</p>
+
+<p>The system works by having the user place at least two pins in the physical environment, corresponding to identifiable infrastructure access points. In the video above, these are manholes. The application links the user’s location to the nearest pin, performs spatial alignment and visualises the underground infrastructure in an AR environment.</p>
+
+<p>At this stage, the application is primarily designed for smaller areas, such as visualising where underground pipes and cables run through your backyard.</p>
+
+<p>Densely urbanised environments introduce additional challenges, particularly when it comes to accurate spatial alignment and reference point selection. These could be addressed by allowing the operator to explicitly match selected reference points with their corresponding physical markers.</p>
+
+<p>There’s certainly room for improvement. A future iteration could involve training a YOLO model to automatically recognise different types of infrastructure access points, potentially eliminating most of the manual work. The visualisation itself could also be improved.</p>
+
+<p>I’ve left these improvements for a future iteration, as the main purpose of this small project was to demonstrate how a relatively simple approach can transform the way we visualise and interact with spatial data.</p>
+
+<nav class="postNav" aria-label="More posts">
+<a href="parking-detection.html"><span>&larr; Previous</span>How to Find an Available Parking Space in Central Belgrade?</a>
+<a href="ai-city-guide.html" class="next"><span>Next &rarr;</span>Are We Still “Googling” in the Age of AI?</a>
+</nav>
+
+</main>
+
+<footer>
+<div class="container">
+<p>© 2026 Goran Mimic</p>
+</div>
+</footer>
+
+</body>
+</html>

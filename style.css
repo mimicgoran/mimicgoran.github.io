@@ -437,6 +437,18 @@ background:#0b1622;
 margin:0 auto 32px;
 }
 
+.post > ul, .post > ol{
+font-size:18px;
+line-height:1.7;
+color:#d6d6d6;
+margin-bottom:20px;
+padding-left:26px;
+}
+
+.post > ul li, .post > ol li{
+margin-bottom:8px;
+}
+
 .post > p:not(.postMeta){
 font-size:18px;
 line-height:1.7;
