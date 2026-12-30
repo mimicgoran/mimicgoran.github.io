@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A System Is Only as Resilient as Its Weakest Link | Goran Mimić</title>
+<meta name="description" content="A small GIS simulation by Goran Mimić showing how street closures redistribute trips through a traffic network, and which connections are critical.">
+<link rel="canonical" href="https://mimicgoran.github.io/blog/network-resilience.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="A System Is Only as Resilient as Its Weakest Link">
+<meta property="og:description" content="A small GIS simulation showing how street closures redistribute trips through a traffic network, and which connections are critical.">
+<meta property="og:url" content="https://mimicgoran.github.io/blog/network-resilience.html">
+<meta property="og:image" content="https://mimicgoran.github.io/media/network-resilience.jpg">
+
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "VideoObject",
+"name": "A System Is Only as Resilient as Its Weakest Link",
+"description": "A small GIS simulation showing how street closures redistribute trips through a traffic network, and which connections are critical.",
+"thumbnailUrl": "https://mimicgoran.github.io/media/network-resilience.jpg",
+"contentUrl": "https://mimicgoran.github.io/media/network-resilience.mp4",
+"uploadDate": "2026-12-30T17:00:00+01:00",
+"duration": "PT16S",
+"author": {"@type": "Person", "name": "Goran Mimić", "alternateName": "Goran Mimic", "url": "https://mimicgoran.github.io/"}
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+<div class="container navContainer">
+<h2>Goran Mimić</h2>
+
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../index.html#notes">Projects &amp; Notes</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<main class="container post">
+
+<a href="../index.html#notes" class="postBack">&larr; Projects &amp; Notes</a>
+
+<h1>A System Is Only as Resilient as Its Weakest Link</h1>
+<p class="postMeta">Goran Mimić</p>
+
+<video class="postVideo" controls muted playsinline preload="metadata" width="864" height="1080" poster="../media/network-resilience.jpg" aria-label="Screen recording of the Network Stress Simulator: streets are closed one by one and the route and traffic flow change across the network">
+<source src="../media/network-resilience.mp4" type="video/mp4">
+</video>
+
+<p>Every infrastructure network can be viewed as a graph, that is, as nodes and connections through which flows are distributed. When one connection fails, the flow does not disappear but is redistributed to alternative directions, if there are any. Therefore, true resilience is not reflected in the absence of weaknesses, but in the network’s ability to prevent their consequences from turning into the collapse of the whole.</p>
+
+<p>To demonstrate this with an example familiar to everyone, I created a small GIS simulation of the traffic network. Close streets and watch how your route changes, but also how hundreds of simulated trips are redistributed throughout the network: which streets become bypasses, which are relieved, and which trips remain completely cut off. This clearly shows which connections are critical and where the network is resilient.</p>
+
+<p>The streets are just an example here, as the same approach applies to electrical, water and telecommunications networks, but also to any other.</p>
+
+<p class="postMeta">Street data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Simulated results, not real traffic data.</p>
+
+</main>
+
+<footer>
+<div class="container">
+<p>© 2026 Goran Mimic</p>
+</div>
+</footer>
+
+</body>
+</html>
