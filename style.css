@@ -294,3 +294,90 @@ max-width:100%;
 }
 
 }
+
+/* PROJECTS & NOTES */
+
+.notes{
+display:grid;
+gap:20px;
+max-width:900px;
+margin:auto;
+}
+
+.noteCard{
+display:grid;
+grid-template-columns:300px 1fr;
+gap:25px;
+align-items:center;
+color:white;
+text-decoration:none;
+}
+
+.noteCard img{
+width:100%;
+height:auto;
+aspect-ratio:4/3;
+object-fit:cover;
+object-position:top;
+border-radius:10px;
+display:block;
+}
+
+.post{
+max-width:760px;
+padding:50px 0;
+}
+
+.postBack{
+color:#f2a678;
+text-decoration:none;
+font-weight:500;
+}
+
+.post h1{
+font-size:40px;
+line-height:1.2;
+margin:20px 0 8px;
+}
+
+.postMeta{
+color:#c9c9c9;
+margin-bottom:28px;
+}
+
+.postVideo{
+display:block;
+width:100%;
+height:auto;
+max-height:75vh;
+border-radius:16px;
+background:#0b1622;
+margin-bottom:32px;
+}
+
+.post > p:not(.postMeta){
+font-size:18px;
+line-height:1.7;
+color:#d6d6d6;
+margin-bottom:20px;
+}
+
+@media (max-width:768px){
+
+#notes{
+scroll-margin-top:80px;
+}
+
+.noteCard{
+grid-template-columns:1fr;
+}
+
+.post{
+padding:30px 0;
+}
+
+.post h1{
+font-size:30px;
+}
+
+}
